@@ -3,6 +3,50 @@
 <title>Chá de fraldas • Ana e João</title>
 <script>const API = "https://script.google.com/macros/s/AKfycbxpITwMf7oOr0w8SPv-SATRmHEJ57_J40Ex9w1ZiAR2SldJzkUP5xIYJoAYvx9AfDme/exec"; // Cole o endereço /exec entre as aspas
 </script>
+.hero h1 {
+  max-width: 40%;
+  margin: 20px 0 25px;
+  line-height: 1.05;
+}
+
+.titulo-cha {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4.2vw, 64px);
+  font-weight: normal;
+  letter-spacing: -2px;
+  color: #503857;
+}
+
+.nome-bebe {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: clamp(65px, 7.5vw, 110px);
+  font-weight: normal;
+  font-style: italic;
+  letter-spacing: -4px;
+  color: #965570;
+  margin-top: 4px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 760px) {
+  .hero h1 {
+    max-width: 100%;
+    text-align: center;
+    margin: 12px 0 18px;
+  }
+
+  .titulo-cha {
+    font-size: clamp(32px, 8vw, 44px);
+    letter-spacing: -1px;
+  }
+
+  .nome-bebe {
+    font-size: clamp(58px, 15vw, 80px);
+    letter-spacing: -3px;
+  }
+}
 <style>
 *{box-sizing:border-box}
 :root{--ink:#503857;--purple:#704979;--muted:#716474;--paper:#fffaf2}
